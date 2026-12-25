@@ -6,7 +6,9 @@ An Android app with the Covid-19 numbers of every country: cases, deaths, recove
 
 ## Screenshots
 
-<!-- shots -->
+| Countries | Search | Country |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/countries.png" width="220" alt="Countries"> | <img src="docs/screenshots/search.png" width="220" alt="Search"> | <img src="docs/screenshots/country.png" width="220" alt="Country"> |
 
 ## Features
 
